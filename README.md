@@ -53,10 +53,6 @@ experiments, forensic investigations, and learning notes here.
 -   [ ] SOC Analyst fundamentals
 -   [ ] Hands-on cybersecurity projects
 
-## ⚠️ Disclaimer
-
-All experiments and security testing documented here are for educational
-purposes and are conducted in authorized lab environments.
 
 ------------------------------------------------------------------------
 
