@@ -19,14 +19,18 @@ Forensics, Cybersecurity, Ethical Hacking, and Digital Investigation.
 
 ## 🛠️ Tools & Technologies
 
-  Category            Tools
-  ------------------- ----------------------------
-  Operating Systems   Kali Linux, Windows, Linux
-  Network Analysis    Wireshark, Nmap
-  Web Security        Burp Suite
-  Digital Forensics   Autopsy (Learning)
-  Password Auditing   John the Ripper
-  Version Control     Git, GitHub
+| Category | Tools & Technologies |
+|---|---|
+| **Operating Systems** | Kali Linux, Linux, Windows |
+| **Reconnaissance** | Nmap, WHOIS, Gobuster, DNS Enumeration |
+| **Web Application Security** | Burp Suite, OWASP ZAP, SQL Injection Testing, XSS Testing |
+| **Network Security** | Wireshark, Netcat, TCP/IP, Traceroute |
+| **Password Security** | John the Ripper, Hashcat |
+| **Digital Forensics** | Autopsy, FTK Imager, ExifTool |
+| **Penetration Testing** | Metasploit Framework |
+| **Programming Languages** | Python, Bash |
+| **Version Control** | Git, GitHub |
+| **Learning Platforms** | TryHackMe, PortSwigger Web Security Academy, Hack The Box |
 
 ## 🔬 Areas of Interest
 
